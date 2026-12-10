@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 8 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 11.8% | 10.1–13.7% | 9.7–14.2% | 9.4–14.6% | 8.8–15.4% |
+| N/A | [Poll Average](average.html) | 11.9% | 10.1–14.0% | 9.7–14.5% | 9.4–15.0% | 8.8–15.9% |
+| [3–7 December 2026](2026-12-07-NMS.html) | NMS | 13.5% | 12.2–15.0% | 11.8–15.4% | 11.5–15.7% | 10.9–16.5% |
 | [18–28 November 2026](2026-11-28-AKO.html) | AKO <br> TV JOJ | 10.7% | 9.5–12.1% | 9.2–12.4% | 8.9–12.8% | 8.4–13.5% |
 | [16–24 November 2026](2026-11-24-Focus.html) | Focus <br> 360tka.sk | 11.2% | 10.0–12.5% | 9.6–12.9% | 9.4–13.2% | 8.8–13.9% |
 | [16–20 November 2026](2026-11-20-Ipsos.html) | Ipsos <br> Denník N | 12.3% | 11.1–13.7% | 10.7–14.1% | 10.4–14.5% | 9.8–15.2% |
@@ -135,13 +136,14 @@ The following table shows the probability mass function per percentage block of 
 | 7.5–8.5% | 0.2% | 100% |  |
 | 8.5–9.5% | 3% | 99.8% |  |
 | 9.5–10.5% | 14% | 96% |  |
-| 10.5–11.5% | 25% | 82% |  |
-| 11.5–12.5% | 26% | 57% | Median |
-| 12.5–13.5% | 19% | 31% |  |
-| 13.5–14.5% | 9% | 12% |  |
-| 14.5–15.5% | 2% | 3% |  |
-| 15.5–16.5% | 0.4% | 0.4% |  |
-| 16.5–17.5% | 0% | 0% |  |
+| 10.5–11.5% | 24% | 82% |  |
+| 11.5–12.5% | 24% | 58% | Median |
+| 12.5–13.5% | 19% | 35% |  |
+| 13.5–14.5% | 11% | 16% |  |
+| 14.5–15.5% | 4% | 5% |  |
+| 15.5–16.5% | 0.8% | 0.9% |  |
+| 16.5–17.5% | 0.1% | 0.1% |  |
+| 17.5–18.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -153,6 +155,7 @@ Last result: **0** seats (General Election of 8 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
+| [3–7 December 2026](2026-12-07-NMS.html) | NMS | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [18–28 November 2026](2026-11-28-AKO.html) | AKO <br> TV JOJ | 2 | 2 | 2 | 2 | 2 |
 | [16–24 November 2026](2026-11-24-Focus.html) | Focus <br> 360tka.sk | 2 | 2 | 2 | 2 | 2–3 |
 | [16–20 November 2026](2026-11-20-Ipsos.html) | Ipsos <br> Denník N | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -270,8 +273,8 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0.1% | 100% |  |
-| 2 | 85% | 99.9% | Median |
-| 3 | 15% | 15% |  |
+| 2 | 82% | 99.9% | Median |
+| 3 | 18% | 18% |  |
 | 4 | 0% | 0% |  |
 
 

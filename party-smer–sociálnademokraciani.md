@@ -10,7 +10,8 @@ Last result: **24.1%** (General Election of 8 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.4% | 15.9–19.1% | 15.5–19.5% | 15.1–20.0% | 14.5–20.8% |
+| N/A | [Poll Average](average.html) | 17.1% | 15.5–18.7% | 15.1–19.2% | 14.7–19.6% | 14.0–20.4% |
+| [3–7 December 2026](2026-12-07-NMS.html) | NMS | 16.4% | 14.9–18.0% | 14.5–18.4% | 14.2–18.8% | 13.5–19.6% |
 | [18–28 November 2026](2026-11-28-AKO.html) | AKO <br> TV JOJ | 17.2% | 15.7–18.8% | 15.3–19.3% | 15.0–19.7% | 14.3–20.5% |
 | [16–24 November 2026](2026-11-24-Focus.html) | Focus <br> 360tka.sk | 17.3% | 15.8–18.9% | 15.4–19.3% | 15.1–19.7% | 14.4–20.5% |
 | [16–20 November 2026](2026-11-20-Ipsos.html) | Ipsos <br> Denník N | 17.2% | 15.8–18.9% | 15.4–19.3% | 15.0–19.7% | 14.4–20.5% |
@@ -124,16 +125,17 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 0.6% | 100% |  |
-| 14.5–15.5% | 5% | 99.3% |  |
-| 15.5–16.5% | 17% | 95% |  |
-| 16.5–17.5% | 30% | 77% | Median |
-| 17.5–18.5% | 28% | 47% |  |
-| 18.5–19.5% | 14% | 19% |  |
-| 19.5–20.5% | 4% | 5% |  |
-| 20.5–21.5% | 0.7% | 0.8% |  |
-| 21.5–22.5% | 0.1% | 0.1% |  |
+| 11.5–12.5% | 0% | 100% |  |
+| 12.5–13.5% | 0.1% | 100% |  |
+| 13.5–14.5% | 2% | 99.8% |  |
+| 14.5–15.5% | 9% | 98% |  |
+| 15.5–16.5% | 23% | 89% |  |
+| 16.5–17.5% | 31% | 66% | Median |
+| 17.5–18.5% | 23% | 35% |  |
+| 18.5–19.5% | 10% | 12% |  |
+| 19.5–20.5% | 2% | 3% |  |
+| 20.5–21.5% | 0.3% | 0.3% |  |
+| 21.5–22.5% | 0% | 0% |  |
 | 22.5–23.5% | 0% | 0% |  |
 | 23.5–24.5% | 0% | 0% | Last Result |
 
@@ -146,7 +148,8 @@ Last result: **4** seats (General Election of 8 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
+| N/A | [Poll Average](average.html) | 3 | 3 | 3–4 | 3–4 | 2–4 |
+| [3–7 December 2026](2026-12-07-NMS.html) | NMS | 3 | 3 | 3 | 3–4 | 3–4 |
 | [18–28 November 2026](2026-11-28-AKO.html) | AKO <br> TV JOJ | 3 | 3 | 3–4 | 3–4 | 3–4 |
 | [16–24 November 2026](2026-11-24-Focus.html) | Focus <br> 360tka.sk | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
 | [16–20 November 2026](2026-11-20-Ipsos.html) | Ipsos <br> Denník N | 3 | 3 | 3–4 | 3–4 | 3–4 |
@@ -263,8 +266,8 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 2 | 0.5% | 100% |  |
-| 3 | 85% | 99.5% | Median |
-| 4 | 14% | 14% | Last Result |
+| 3 | 90% | 99.5% | Median |
+| 4 | 9% | 9% | Last Result |
 | 5 | 0% | 0% |  |
 
 
