@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 8 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0.6% | 0.3–1.0% | 0.3–1.1% | 0.2–1.2% | 0.2–1.5% |
+| [11–18 December 2026](2026-12-18-AKO.html) | AKO <br> JOJ 24 | 0.0% | N/A | N/A | N/A | N/A |
 | [3–7 December 2026](2026-12-07-NMS.html) | NMS | 0.5% | 0.3–0.9% | 0.3–1.1% | 0.2–1.2% | 0.2–1.4% |
 | [18–28 November 2026](2026-11-28-AKO.html) | AKO <br> TV JOJ | 0.0% | N/A | N/A | N/A | N/A |
 | [16–24 November 2026](2026-11-24-Focus.html) | Focus <br> 360tka.sk | 0.6% | 0.4–1.0% | 0.3–1.2% | 0.3–1.3% | 0.2–1.5% |
@@ -140,6 +141,7 @@ Last result: **0** seats (General Election of 8 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [11–18 December 2026](2026-12-18-AKO.html) | AKO <br> JOJ 24 |  |  |  |  |  |
 | [3–7 December 2026](2026-12-07-NMS.html) | NMS | 0 | 0 | 0 | 0 | 0 |
 | [18–28 November 2026](2026-11-28-AKO.html) | AKO <br> TV JOJ |  |  |  |  |  |
 | [16–24 November 2026](2026-11-24-Focus.html) | Focus <br> 360tka.sk | 0 | 0 | 0 | 0 | 0 |
